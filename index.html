@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jornal Raízes Paranaenses</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 15mm 12mm;
+            background-color: #ffffff;
+            @bottom-right {
+                content: "Pág. " counter(page);
+                font-family: Arial, sans-serif;
+                font-size: 8pt;
+                color: #718096;
+            }
+        }
+        
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #2d3748;
+            line-height: 1.5;
+            margin: 0;
+            padding: 0;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        .journal-header {
+            text-align: center;
+            border-bottom: 4px double #1a202c;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .journal-title {
+            font-size: 26pt;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .journal-tagline {
+            font-size: 11pt;
+            font-style: italic;
+            color: #4a5568;
+            margin: 5px 0 0 0;
+        }
+
+        .page-container {
+            page-break-after: always;
+            border-bottom: 1px solid #cbd5e0;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .page-container:last-child {
+            page-break-after: avoid;
+            border-bottom: none;
+        }
+
+        .page-label {
+            font-family: Arial, sans-serif;
+            font-size: 9pt;
+            font-weight: bold;
+            color: #e2e8f0;
+            background-color: #1a202c;
+            display: inline-block;
+            padding: 2px 8px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        h1.headline {
+            font-size: 20pt;
+            font-family: 'Times New Roman', serif;
+            font-weight: bold;
+            line-height: 1.2;
+            color: #000000;
+            margin-top: 0;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        h2.section-title {
+            font-size: 14pt;
+            font-family: 'Times New Roman', serif;
+            color: #1a202c;
+            border-left: 4px solid #2b6cb0;
+            padding-left: 8px;
+            margin-top: 20px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            font-size: 10.5pt;
+            text-align: justify;
+            text-indent: 1.5em;
+            margin: 0 0 10px 0;
+        }
+
+        .editorial-box {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            padding: 12px;
+            margin-top: 15px;
+        }
+
+        .editorial-box h3 {
+            margin-top: 0;
+            font-size: 11pt;
+            font-family: Arial, sans-serif;
+            color: #2b6cb0;
+        }
+
+        .image-container {
+            text-align: center;
+            margin: 15px 0;
+            background-color: #edf2f7;
+            padding: 15px;
+            border: 1px dashed #cbd5e0;
+        }
+
+        .image-placeholder {
+            font-family: Arial, sans-serif;
+            font-size: 10pt;
+            font-weight: bold;
+            color: #4a5568;
+        }
+
+        .image-caption {
+            font-family: Arial, sans-serif;
+            font-size: 8.5pt;
+            font-style: italic;
+            color: #718096;
+            margin-top: 5px;
+        }
+
+        ul {
+            margin: 0 0 12px 0;
+            padding-left: 20px;
+        }
+
+        li {
+            font-size: 10.5pt;
+            margin-bottom: 5px;
+            text-align: justify;
+        }
+
+        .highlight-box {
+            background-color: #ebf8ff;
+            border-left: 4px solid #3182ce;
+            padding: 10px 12px;
+            margin: 15px 0;
+        }
+
+        .highlight-box h3 {
+            margin: 0 0 5px 0;
+            font-size: 11pt;
+            font-family: Arial, sans-serif;
+            color: #2b6cb0;
+        }
+
+        .highlight-box p {
+            margin: 0;
+            text-indent: 0;
+            font-size: 10pt;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+
+        th {
+            background-color: #2d3748;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            font-size: 10pt;
+            font-weight: bold;
+            padding: 8px;
+            text-align: left;
+            border: 1px solid #2d3748;
+        }
+
+        td {
+            font-size: 10pt;
+            padding: 8px;
+            border: 1px solid #cbd5e0;
+            text-align: left;
+        }
+
+        tr:nth-child(even) td {
+            background-color: #f7fafc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="journal-header">
+        <h1 class="journal-title">Jornal Raízes Paranaenses</h1>
+        <div class="journal-tagline">"Nossa História, Nossa Gente" | Edição Especial Integrada</div>
+    </div>
+
+    <div class="page-container">
+        <div class="page-label">Página 1</div>
+        <h1 class="headline">O PARANÁ QUE VOCÊ NÃO CONHECE:<br>UMA VIAGEM PELA NOSSA HISTÓRIA</h1>
+        
+        <div class="image-container">
+            <div class="image-placeholder">[IMAGEM PRINCIPAL: ESPAÇO PARA FOTOGRAFIA DE ARAUCÁRIAS DO PARANÁ]</div>
+            <div class="image-caption">Destaque Visual: As imponentes Araucárias paranaenses, símbolo maior de nossa terra e testemunhas do tempo.</div>
+        </div>
+
+        <div class="editorial-box">
+            <h3>✍️ Editorial: O Resgate do Nosso Passado</h3>
+            <p>Olhar para o Paraná de hoje é enxergar um estado próspero, moderno e repleto de diversidade. Mas você já parou para pensar em quem pisou e cultivou estas terras antes de nós? Este jornal nasce do desejo de redescobrir as nossas verdadeiras origens.</p>
+            <p>Das heranças muitas vezes silenciadas dos povos africanos e indígenas às colônias europeias e asiáticas que transformaram nossas paisagens, cada pedaço do nosso chão tem uma memória guardada. Conhecer o passado não é apenas decorar datas frias; é entender criticamente quem somos para construir um futuro mais justo. Boa leitura!</p>
+        </div>
+    </div>
+
+    <div class="page-container">
+        <div class="page-label">Página 2</div>
+        <h2 class="section-title">Os Primeiros Habitantes e os Povos Africanos</h2>
+        
+        <p>A presença de homens e mulheres escravizados foi a base da sustentação econômica do Paraná nos séculos iniciais. Vindos de forma compulsória a partir do século XVII, os povos africanos trabalharam arduamente na pecuária dos Campos Gerais, na extração pioneira da erva-mate e na fundação das primeiras vilas litorâneas e do planalto, como Paranaguá e Curitiba.</p>
+        
+        <p>A resistência se fez viva na preservação de suas expressões e saberes, marcando profundamente a nossa identidade:</p>
+        <ul>
+            <li><strong>Culinária:</strong> O uso do feijão, técnicas de cozimento de ensopados e heranças de subsistência.</li>
+            <li><strong>Religião e Música:</strong> Manifestações culturais fortes como as Congadas (com destaque para as cidades da Lapa e de Paranaguá) e a pulsação do fandango caiçara.</li>
+        </ul>
+
+        <div class="image-container">
+            <div class="image-placeholder">[IMAGEM: ELEMENTOS DA CULTURA AFRICANA, RITMOS E TRADIÇÕES]</div>
+            <div class="image-caption">Legado Vivo: Elementos culturais africanos que influenciaram diretamente a música e as celebrações tradicionais.</div>
+        </div>
+
+        <div class="highlight-box">
+            <h3>💡 Curiosidade Histórica Documentada</h3>
+            <p>O censo oficial de <strong>1798</strong> trouxe um dado estatístico impressionante: na região do Paraná, a população de escravizados já superava numericamente a de indígenas registrados, provando o impacto central da comunidade negra na demografia do estado no século XVIII.</p>
+        </div>
+    </div>
+
+    <div class="page-container">
+        <div class="page-label">Página 3</div>
+        <h2 class="section-title">Os Caminhos da Imigração</h2>
+        
+        <p>Entre o final do século XIX e as primeiras décadas do século XX, o Paraná promoveu uma política de colonização internacional, abrindo fronteiras para o mundo com o objetivo de povoar o território e dinamizar a agricultura familiar.</p>
+
+        <div class="image-container">
+            <div class="image-placeholder">[IMAGEM: ARQUITETURA TÍPICA E PEQUENAS PROPRIEDADES RURAIS DE IMIGRANTES]</div>
+            <div class="image-caption">Arquitetura e Cultivo: O modelo de pequenas propriedades e plantações introduzido pelos imigrantes no interior.</div>
+        </div>
+
+        <ul>
+            <li><strong>Poloneses e Ucranianos:</strong> Fixaram-se na região de Curitiba e no Centro-Sul (como Prudentópolis). Trouxeram a arquitetura de troncos, o cultivo do centeio, as tradicionais <em>pêssankas</em> e as igrejas de rito bizantino com cúpulas arredondadas.</li>
+            <li><strong>Italianos e Alemães:</strong> Os italianos impulsionaram a viticultura e a culinária no núcleo de Santa Felicidade. Os alemães trouxeram técnicas de marcenaria, metalurgia e as primeiras bases de cooperativismo organizado.</li>
+            <li><strong>Japoneses:</strong> Chegaram ao Norte e Norte Pioneiro (Assaí e Londrina), revolucionando as técnicas agrícolas locais com o cultivo extensivo de hortaliças e do próprio café.</li>
+        </ul>
+    </div>
+
+    <div class="page-container">
+        <div class="page-label">Página 4</div>
+        <h2 class="section-title">Migrantes Brasileiros no Paraná</h2>
+        
+        <p>A formação social do Paraná também é fruto de grandes correntes migratórias vindas de outros estados do Brasil a partir da década de 1920:</p>
+        <ul>
+            <li><strong>Paulistas, Mineiros e Nordestinos:</strong> Atraídos pela incrível fertilidade da <strong>"terra roxa"</strong>, subiram em direção ao Norte do estado para abrir clareiras e plantar o <strong>café</strong>. Esse surto migratório acelerou o surgimento de cidades como Londrina e Maringá.</li>
+            <li><strong>Gaúchos e Catarinenses:</strong> Deslocaram-se em direção ao Sudoeste e Oeste do Paraná, implementando a grande lavoura de grãos (soja e milho) e consolidando costumes como o chimarrão e o churrasco.</li>
+        </ul>
+
+        <div class="image-container">
+            <div class="image-placeholder">[IMAGEM/MAPA: ROTAS E FLUXOS DE MIGRAÇÃO INTERNA PARA O PARANÁ]</div>
+            <div class="image-caption">Rotas de Integração: Caminhos abertos por brasileiros de todas as regiões que cruzaram o território estadual.</div>
+        </div>
+
+        <h2 class="section-title">🐎 O Tropeirismo como Elo Comercial Antigo</h2>
+        <p>No século XIX, muito antes das ferrovias, o Paraná era rota dos <strong>tropeiros</strong>. Conduzindo gado e muares do Rio Grande do Sul até as feiras de Sorocaba (SP), esses comboios comerciais criaram caminhos essenciais. Cidades históricas paranaenses — como Rio Negro, Lapa, Castro e Ponta Grossa — nasceram como pontos de pouso desses viajantes.</p>
+    </div>
+
+    <div class="page-container">
+        <div class="page-label">Página 5</div>
+        <h2 class="section-title">Guerras que Transformaram o Paraná</h2>
+        
+        <h3 style="font-family: Arial, sans-serif; color: #2d3748; margin-bottom: 5px;">⚔️ A Revolução Federalista (1893-1895) e o Cerco da Lapa</h3>
+        <p>O Paraná foi o grande palco de confrontos civis violentos durante a República Velha, opondo os <strong>Maragatos</strong> (federalistas) aos <strong>Pica-paus</strong> (legalistas).</p>
+        <ul>
+            <li><strong>O Cerco da Lapa:</strong> Em 1894, a cidade da Lapa resistiu heroicamente por 26 dias ao ataque das forças maragatas, dando tempo para o exército republicano organizar as defesas federais.</li>
+            <li><strong>O Barão do Serro Azul:</strong> Maior produtor de mate da época, negociou financeiramente com os invasores para poupar Curitiba de saques. Acusado injustamente de traição, foi executado na ferrovia Curitiba-Paranaguá.</li>
+            <li><em>Nota Histórica:</em> O conflito ficou conhecido pela extrema crueldade política, com execuções sumárias apelidadas de "Guerra das Degolas".</li>
+        </ul>
+
+        <div class="image-container">
+            <div class="image-placeholder">[IMAGEM: MONUMENTOS HISTÓRICOS OU TRINCHEIRAS DA LAPA]</div>
+            <div class="image-caption">Memórias de Guerra: Monumentos e marcas históricas relembram os duros combates ocorridos em solo paranaense.</div>
+        </div>
+
+        <h3 style="font-family: Arial, sans-serif; color: #2d3748; margin-top: 15px; margin-bottom: 5px;">🌲 A Guerra do Contestado (1912-1916)</h3>
+        <p>Conflito socio-religioso e disputa territorial na fronteira com Santa Catarina. Grandes companhias internacionais ganharam concessões e expulsaram milhares de camponeses locais para construir uma ferrovia e explorar madeira. Sem posses, os posseiros uniram-se em torno de monges messiânicos (como o Monge João Maria), resistindo militarmente contra forças federais na luta pelo direito à terra.</p>
+    </div>
+
+    <div class="page-container">
+        <div class="page-label">Página 6</div>
+        <h2 class="section-title">Ciclos Econômicos do Paraná</h2>
+        
+        <p>O desenvolvimento do território paranaense foi diretamente impulsionado por períodos de forte exploração e produção de riquezas naturais e agrícolas:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Ciclo Econômico</th>
+                    <th>Período de Auge</th>
+                    <th>Impacto no Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Erva-Mate</strong></td>
+                    <td>Final do Século XIX</td>
+                    <td>O "ouro verde". Viabilizou a construção da estrada de ferro Paranaguá-Curitiba e enriqueceu os barões do mate.</td>
+                </tr>
+                <tr>
+                    <td><strong>Madeira</strong></td>
+                    <td>Início do Século XX</td>
+                    <td>Exploração intensa das florestas de Araucária para abastecer o crescimento civil das capitais do Sudeste do país.</td>
+                </tr>
+                <tr>
+                    <td><strong>Café</strong></td>
+                    <td>Décadas de 1930 a 1970</td>
+                    <td>Transformou o solo do Norte na região mais rica do estado, acelerando a urbanização rápida de Londrina e Maringá.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="image-container">
+            <div class="image-placeholder">[IMAGEM: PLANTAÇÕES DE CAFÉ AFETADAS POR EVENTOS CLIMÁTICOS]</div>
+            <div class="image-caption">Fronteiras da Agricultura: Da crise cafeeira à transição para os modernos campos de grãos e mecanização.</div>
+        </div>
+
+        <h3 style="font-family: Arial, sans-serif; color: #2d3748; margin-bottom: 5px;">❄️ A Crise Climatológica: A Geada Negra de 1975</h3>
+        <p>Na madrugada de <strong>18 de julho de 1975</strong>, as temperaturas despencaram drasticamente no Norte paranaense. O fenômeno da Geada Negra queimou os cafezais por completo da noite para o dia. O impacto socioeconômico foi avassalador: pequenos proprietários perderam as lavouras, gerando um colapso comercial e provocando um imenso êxodo rural para os centros urbanos. A partir desse evento, o Paraná substituiu o plantio manual de café pela agricultura mecanizada de soja, milho e trigo.</p>
+    </div>
+
+</body>
+</html>
